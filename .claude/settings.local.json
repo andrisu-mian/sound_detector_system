@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show pipecat-ai)",
+      "Bash(pip show pipecat)"
+    ]
+  }
+}
